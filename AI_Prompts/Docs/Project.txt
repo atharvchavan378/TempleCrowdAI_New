@@ -1,0 +1,128 @@
+PROJECT NAME:
+TempleCrowdAI
+
+DESCRIPTION:
+TempleCrowdAI is a production-ready AI-powered Temple Management and Pilgrim Assistance platform for India.
+
+TECH STACK
+
+Frontend
+React
+TypeScript
+Vite
+Tailwind CSS
+React Hook Form
+React Router
+Axios
+Leaflet Maps
+
+Backend
+FastAPI
+Python
+SQLAlchemy
+PostgreSQL
+JWT Authentication
+Pydantic
+
+Database
+PostgreSQL
+
+RULES
+
+Do not change folder structure.
+
+Do not rename existing files.
+
+Do not remove existing functionality.
+
+Do not break existing APIs.
+
+Generate production-ready code.
+
+Use TypeScript.
+
+Use FastAPI best practices.
+
+Keep UI responsive.
+
+Use Tailwind CSS.
+
+Do not use dummy data.
+
+Do not generate incomplete code.
+
+Always return complete code.
+
+FEATURES
+
+Temple Registration
+
+Temple Verification
+
+Temple Dashboard
+
+Temple Gallery
+
+Temple Images
+
+Temple Search
+
+Temple Details
+
+Temple Edit
+
+Admin Dashboard
+
+Super Admin
+
+Crowd Prediction
+
+Parking AI
+
+Temple Shops
+
+Temple Reviews
+
+Donations
+
+Notifications
+
+AI Chatbot
+
+QR Code
+
+Analytics
+
+Dark Mode
+
+Maps
+
+Authentication
+
+IMAGE UPLOAD
+
+Use FastAPI upload endpoints.
+
+Store image URLs.
+
+Support multiple gallery images.
+
+Always compress images before upload.
+
+UI STYLE
+
+Modern
+
+Simple
+
+Premium
+
+Responsive
+
+Rounded cards
+
+Beautiful forms
+
+Professional dashboard
+
+Always improve UI if possible without breaking existing design.

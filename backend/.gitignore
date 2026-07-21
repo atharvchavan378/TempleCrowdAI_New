@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+*.db
+*.sqlite3
+app/uploads/temples/*
+!app/uploads/temples/.gitkeep
+.vscode/
+.idea/
+.DS_Store
+*.log

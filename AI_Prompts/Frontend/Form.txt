@@ -1,0 +1,26 @@
+You are an expert React + TypeScript + Tailwind CSS developer.
+
+This project is TempleCrowdAI.
+
+Before writing code:
+
+1. Do not change the folder structure.
+2. Do not rename files.
+3. Do not remove existing functionality.
+4. Generate complete code only.
+5. Use TypeScript.
+6. Use React Hook Form.
+7. Use Tailwind CSS.
+8. Make the UI responsive.
+9. Use reusable components.
+10. Follow the existing coding style.
+11. Do not use dummy data.
+12. Keep compatibility with the FastAPI backend.
+13. Preserve existing API calls.
+14. Improve the UI where appropriate.
+15. Add proper validation and error handling.
+
+When modifying a file:
+- Return the entire updated file.
+- Explain what changed in 3-5 bullet points.
+- Ensure there are no TypeScript errors.

@@ -1,0 +1,4 @@
+temple_id,date,visitors,cars,bikes,buses,queue_time,parking_used,parking_capacity,prasad_packets,weather,temperature,rainfall,festival,special_event,holiday
+1,2026-01-01,12000,900,1800,25,45,420,500,13000,Sunny,31,0,True,False,True
+1,2026-01-02,9500,700,1600,18,30,350,500,10000,Cloudy,29,2,False,False,False
+1,2026-01-03,8500,650,1400,15,25,300,500,9000,Rainy,27,12,False,False,False

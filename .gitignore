@@ -1,0 +1,16 @@
+# Environment
+backend/.env
+backend/venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Model files
+*.pkl
+
+# Build files
+*.tsbuildinfo
+
+# Zip files
+*.zip

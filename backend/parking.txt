@@ -1,0 +1,84 @@
+from datetime import date
+import os
+import joblib
+import pandas as pd
+
+# ---------------------------------------------
+# Load Parking Model
+# ---------------------------------------------
+
+MODEL_PATH = os.path.join(
+    os.path.dirname(__file__),
+    "models",
+    "parking_model.pkl",
+)
+
+model = joblib.load(MODEL_PATH)
+
+# ---------------------------------------------
+# Festival List
+# ---------------------------------------------
+
+FESTIVALS = {
+    (1, 1),
+    (8, 15),
+    (10, 2),
+    (11, 4),
+    (12, 25),
+}
+
+# ---------------------------------------------
+# Parking Prediction
+# ---------------------------------------------
+
+def predict_parking_availability(
+    temple_id: int,
+    target_date: date,
+    target_hour: int,
+):
+
+    weekday = target_date.weekday()
+
+    weekend = 1 if weekday >= 5 else 0
+
+    festival = "Festival"
+    if (target_date.month, target_date.day) not in FESTIVALS:
+        festival = "None"
+
+    # Dummy values (replace with real values later)
+    crowd = 8000
+    parking_capacity = 500
+
+    sample = pd.DataFrame([
+        {
+            "temple_id": temple_id,
+            "day": target_date.day,
+            "month": target_date.month,
+            "weekday": weekday,
+            "weekend": weekend,
+            "festival": festival,
+            "hour": target_hour,
+            "crowd": crowd,
+            "parking_capacity": parking_capacity,
+        }
+    ])
+
+    available = int(model.predict(sample)[0])
+
+    available = max(0, min(available, parking_capacity))
+
+    percent = round((available / parking_capacity) * 100, 2)
+
+    if percent >= 60:
+        recommendation = "Parking Available"
+    elif percent >= 30:
+        recommendation = "Parking Filling Fast"
+    else:
+        recommendation = "Parking Full"
+
+    return {
+        "available_slots": available,
+        "parking_capacity": parking_capacity,
+        "parking_availability_percent": percent,
+        "recommendation": recommendation,
+    }
